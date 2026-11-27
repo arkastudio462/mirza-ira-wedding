@@ -19,18 +19,17 @@ export default function Cover({ guest, opened, gone, onOpen }: Props) {
       id="opening-cover"
       aria-hidden={opened || undefined}
       inert={opened || undefined}
-      className={`cover-curtain fixed inset-0 z-50 flex flex-col items-center justify-between overflow-hidden bg-sage-darker px-6 py-10 text-center sm:py-14 ${
-        opened ? "opened" : ""
-      }`}
+      className={`cover-curtain fixed inset-0 z-50 flex flex-col items-center justify-between overflow-hidden bg-sage-darker px-6 py-10 text-center sm:py-14 ${opened ? "opened" : ""
+        }`}
       style={gone ? { display: "none" } : undefined}
     >
       <Image
-        src="/images/new/Playful Peace Sign Couple Portrait.png"
+        src="/images/new/Cool Minimalist Couple Portrait.png"
         alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama"
         fill
         priority
         sizes="100vw"
-        className="scale-105 object-cover object-[10%_32%]"
+        className="scale-105 object-cover object-[45%_32%]"
       />
 
       <div className="absolute inset-0 bg-gradient-to-b from-sage-darker/60 via-sage-deep/55 to-sage-darker/95" />
