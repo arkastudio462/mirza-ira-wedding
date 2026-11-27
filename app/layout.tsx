@@ -70,12 +70,21 @@ export const metadata: Metadata = {
     siteName: "The Wedding of Mirza & Ira",
     type: "website",
     locale: "id_ID",
-    images: [{ url: "https://mirza-ira.vercel.app/opengraph-image.jpg?opengraph-image.1n6jddlkcpzci.jpg" }]
+    images: [
+      {
+        url: "/opengraph-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Undangan Pernikahan Mirza & Ira",
+        type: "image/jpeg",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "The Wedding of Mirza & Ira",
     description: `${wedding.dateLabel} — Jakarta.`,
+    images: ["/opengraph-image.jpg"],
   },
 };
 
