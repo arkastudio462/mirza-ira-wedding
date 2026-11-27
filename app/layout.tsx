@@ -70,6 +70,7 @@ export const metadata: Metadata = {
     siteName: "The Wedding of Mirza & Ira",
     type: "website",
     locale: "id_ID",
+    images: [{ url: "https://mirza-ira.vercel.app/opengraph-image.jpg?opengraph-image.1n6jddlkcpzci.jpg" }]
   },
   twitter: {
     card: "summary_large_image",
