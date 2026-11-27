@@ -80,19 +80,22 @@ Semua data pernikahan terpusat di **`lib/wedding.ts`**:
 
 Tanggal, venue, rekening, dan kisah saat ini adalah **contoh** — silakan ganti dengan data sebenarnya. Tanggal utama juga dipakai untuk hitung mundur dan tautan Google Calendar.
 
-Foto berada di `public/images/adat/`:
+Foto berada di `public/images/booth/`:
 
 | Berkas | Dipakai di |
 | --- | --- |
-| `adat-cover.jpg` | Sampul pembuka |
-| `adat-couple-umbrella.jpg` | Latar hero & galeri |
-| `adat-couple-stand.jpg` | Foto utama hero & galeri |
-| `adat-couple-look.jpg` | Ayat |
-| `adat-couple-close.jpg` | Kisah |
-| `adat-groom.jpg` | Galeri (mempelai pria) |
-| `adat-bride.jpg` | Galeri (mempelai wanita) |
+| `IMG_20261127_161050.jpg.jpeg` | Sampul pembuka & galeri |
+| `IMG_20261127_160953.jpg.jpeg` | Latar hero & galeri |
+| `IMG_20261127_160735.jpg.jpeg` | Foto utama hero & galeri |
+| `IMG_20261127_161009.jpg.jpeg` | Ayat & galeri |
+| `IMG_20261127_160637.jpg.jpeg` | Kisah & galeri |
+| `IMG_20261127_160819.jpg.jpeg` | Galeri |
+| `IMG_20261127_160911.jpg.jpeg` | Galeri |
+| `IMG_20261127_161009.jpg.jpeg` | Galeri |
+| `IMG_20261127_161037.jpg.jpeg` | Galeri |
+| `IMG_20261127_161141.jpg.jpeg` | Galeri |
 
-Ganti berkas dengan nama yang sama (disarankan rasio potret 3:4) agar tidak perlu mengubah kode.
+Semua foto berukuran portrait 3:4 sehingga pas dengan frame di halaman ini (galeri memakai `aspect-[3/4]`). Sepuluh foto tampil di galeri; lima di antaranya juga dipakai di sampul, hero, ayat, dan kisah. Bila mengganti berkas, perbarui juga nama berkasnya di `components/site/` (Cover, Hero, Quote, Couple, Gallery).
 
 Musik latar diambil dari `public/audio/musik.mp3`. Ganti berkas itu untuk mengganti lagu; bila ingin nama lain, ubah konstanta `SRC` di `components/useMusic.ts`.
 
@@ -146,7 +149,7 @@ components/
 lib/
   wedding.ts          pusat data undangan
   supabase.ts         klien & tipe data
-public/images/adat/   foto busana adat
+public/images/booth/  foto booth pasangan
 public/audio/         berkas musik latar
 supabase/
   schema.sql          tabel, RLS, realtime

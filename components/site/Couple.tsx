@@ -121,8 +121,8 @@ export default function Couple() {
             <div className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-md">
                 <Image
-                  src="/images/adat/adat-couple-close.jpg"
-                  alt="Momen hangat Mirza dan Ira dalam balutan busana adat"
+                  src="/images/new/Playful Couple Portrait in Sage Green.png"
+                  alt="Momen hangat Mirza dan Ira di bilik foto"
                   fill
                   sizes="(max-width: 768px) 100vw, 440px"
                   className="parallax-photo-soft object-cover object-top"

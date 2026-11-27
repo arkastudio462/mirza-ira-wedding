@@ -92,8 +92,12 @@ export default function RootLayout({
     <html
       lang="id"
       className={`${serif.variable} ${sans.variable} ${script.variable} ${arabic.variable} scroll-smooth`}
+      suppressHydrationWarning
     >
-      <body className="bg-botanical-pattern text-sage-deep selection:bg-gold-champagne/25 selection:text-sage-deep">
+      <body
+        className="bg-botanical-pattern text-sage-deep selection:bg-gold-champagne/25 selection:text-sage-deep"
+        suppressHydrationWarning
+      >
         {children}
       </body>
     </html>

@@ -70,7 +70,7 @@ export default function Hero({ opened }: Props) {
       }`}
     >
       <Image
-        src="/images/adat/adat-couple-umbrella.jpg"
+        src="/images/new/Playful Peace Sign Couple Portrait.png"
         alt=""
         aria-hidden="true"
         fill
@@ -113,8 +113,8 @@ export default function Hero({ opened }: Props) {
           <div className="absolute -inset-2.5 rounded-[9999px_9999px_1.25rem_1.25rem] border border-gold-champagne/55" />
           <div className="arch-frame relative aspect-[3/4] overflow-hidden bg-sage-mist shadow-luxury">
             <Image
-              src="/images/adat/adat-couple-stand.jpg"
-              alt="Muhammad Mirza Fahlefi dan Ira Rahmawati dalam balutan busana adat"
+              src="/images/new/Playful Poke Selfie Against Sage Green.png"
+              alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama di bilik foto"
               fill
               sizes="(max-width: 640px) 80vw, 384px"
               className="parallax-photo object-cover object-top"

@@ -25,12 +25,12 @@ export default function Cover({ guest, opened, gone, onOpen }: Props) {
       style={gone ? { display: "none" } : undefined}
     >
       <Image
-        src="/images/adat/adat-cover.jpg"
-        alt="Muhammad Mirza Fahlefi dan Ira Rahmawati dalam balutan busana adat"
+        src="/images/new/Playful Peace Sign Couple Portrait.png"
+        alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama"
         fill
         priority
         sizes="100vw"
-        className="scale-105 object-cover object-top"
+        className="scale-105 object-cover object-[10%_32%]"
       />
 
       <div className="absolute inset-0 bg-gradient-to-b from-sage-darker/60 via-sage-deep/55 to-sage-darker/95" />

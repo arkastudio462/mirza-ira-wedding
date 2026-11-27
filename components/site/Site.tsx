@@ -101,7 +101,7 @@ export default function Site() {
               {wedding.monogram.groom} &amp; {wedding.monogram.bride}
             </p>
             <p className="mt-6 text-[11px] text-sage-soft/75">
-              {wedding.dateLabel} • Dibuat dengan penuh cinta
+              {wedding.dateLabel}
             </p>
           </div>
         </footer>

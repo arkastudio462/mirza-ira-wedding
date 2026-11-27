@@ -19,8 +19,8 @@ export default function Quote() {
                 <div className="absolute -inset-2 rounded-[9999px_9999px_1.25rem_1.25rem] border border-sage-soft/30" />
                 <div className="arch-frame relative h-full w-full overflow-hidden shadow-md">
                   <Image
-                    src="/images/adat/adat-couple-look.jpg"
-                    alt="Mirza dan Ira saling menatap dalam balutan busana adat"
+                    src="/images/new/Flash-Lit Duo Against Sage Green.png"
+                    alt="Mirza dan Ira berfoto bersama"
                     fill
                     sizes="(max-width: 640px) 224px, 256px"
                     className="parallax-photo-soft object-cover object-top"

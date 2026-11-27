@@ -6,28 +6,53 @@ import Reveal from "./Reveal";
 
 const PHOTOS = [
   {
-    src: "/images/adat/adat-couple-umbrella.jpg",
-    alt: "Mirza dan Ira berfoto bersama dengan payung dalam balutan busana adat",
-    caption: "Balutan Busana Adat",
-    position: "object-top",
+    src: "/images/new/Playful Couple Portrait in Sage Green.png",
+    alt: "Ira memeluk dan mencium pipi Mirza di bilik foto",
+    caption: "",
+    position: "object-center",
+    className: "col-span-2 aspect-[4/3] sm:aspect-[16/9]",
   },
   {
-    src: "/images/adat/adat-couple-stand.jpg",
-    alt: "Mirza dan Ira berdiri berpegangan tangan dengan busana adat",
-    caption: "Tangan yang Bergenggam",
-    position: "object-top",
+    src: "/images/new/Playful Couple Selfie on Sage Green.png",
+    alt: "Ira bersandar ke arah Mirza, keduanya menatap kamera",
+    caption: "",
+    position: "object-center",
+    className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/adat-groom.jpg",
-    alt: "Muhammad Mirza Fahlefi dalam balutan busana adat pria",
-    caption: "Sang Mempelai Pria",
-    position: "object-top",
+    src: "/images/new/Playful Poke Selfie Against Sage Green.png",
+    alt: "Ira memasang wajah lucu sementara Mirza menunjuk ke arahnya",
+    caption: "",
+    position: "object-center",
+    className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/adat-bride.jpg",
-    alt: "Ira Rahmawati dalam balutan busana adat wanita",
-    caption: "Sang Mempelai Wanita",
-    position: "object-top",
+    src: "/images/new/Sage Green Couple Portrait.png",
+    alt: "Ira manyun sementara Mirza menatapnya",
+    caption: "",
+    position: "object-center",
+    className: "col-span-1 aspect-[3/4]",
+  },
+  {
+    src: "/images/new/Playful Peace Sign Couple Portrait.png",
+    alt: "Mirza dan Ira bergandengan mesra di bilik foto merah",
+    caption: "",
+    position: "object-center",
+    className: "col-span-1 aspect-[3/4]",
+  },
+  {
+    src: "/images/new/Flash-Lit Duo Against Sage Green.png",
+    alt: "Mirza dan Ira berpose kompak dengan tangan bersedekap",
+    caption: "",
+    position: "object-center",
+    className: "col-span-1 aspect-[3/4]",
+  },
+  {
+    src: "/images/new/Couple Portrait Against Green Wall.png",
+    alt: "Mirza dan Ira bergaya jenaka dengan tangan membentuk cakar",
+    caption: "",
+    position: "object-center",
+    className: "col-span-1 sm:col-span-1 aspect-[3/4]",
   },
 ];
 
@@ -65,17 +90,21 @@ export default function Gallery() {
 
         <div className="grid grid-cols-2 gap-3.5 sm:gap-6">
           {PHOTOS.map((item, i) => (
-            <Reveal key={item.caption} delay={i * 70}>
+            <Reveal
+              key={item.caption || i}
+              delay={i * 70}
+              className={item.className || "col-span-1"}
+            >
               <button
                 type="button"
                 onClick={() => open(i)}
-                className="group relative aspect-[3/4] w-full cursor-pointer overflow-hidden rounded-2xl border border-gold-champagne/25 shadow-luxury focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-champagne sm:rounded-3xl"
+                className={`group relative h-full min-h-[180px] w-full cursor-pointer overflow-hidden rounded-2xl border border-gold-champagne/25 shadow-luxury focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-champagne sm:rounded-3xl ${item.className?.includes("aspect-") ? "" : "aspect-[3/4]"}`}
               >
                 <Image
                   src={item.src}
                   alt={item.alt}
                   fill
-                  sizes="(max-width: 640px) 50vw, 384px"
+                  sizes="(max-width: 640px) 100vw, 768px"
                   className={`object-cover ${item.position} transition-transform duration-700 group-hover:scale-105`}
                 />
                 <span className="absolute inset-0 flex items-end bg-gradient-to-t from-sage-darker/75 via-transparent to-transparent p-4 text-left opacity-80 transition-opacity duration-300 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100">
