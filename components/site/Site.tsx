@@ -90,17 +90,17 @@ export default function Site() {
 
         <footer className="px-4 pb-28 pt-10 text-center sm:pb-32">
           <div className="mx-auto max-w-lg">
-            <p className="text-xs leading-relaxed text-sage-soft sm:text-sm">
+            <p className="text-xs leading-relaxed text-ink-soft sm:text-sm">
               Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila
               Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
             </p>
-            <p className="mt-4 font-serif text-lg font-semibold text-sage-deep">
+            <p className="mt-4 font-serif text-lg font-semibold text-ink">
               Wassalamu’alaikum Warahmatullahi Wabarakatuh
             </p>
             <p className="mt-4 font-script text-4xl text-gold-champagne sm:text-5xl">
               {wedding.monogram.groom} &amp; {wedding.monogram.bride}
             </p>
-            <p className="mt-6 text-[11px] text-sage-soft/75">
+            <p className="mt-6 text-[11px] text-ink-soft/75">
               {wedding.dateLabel}
             </p>
           </div>

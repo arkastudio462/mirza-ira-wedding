@@ -91,7 +91,7 @@ export default function Chrome({ playing, onToggleMusic, toast }: Props) {
         aria-pressed={playing}
         title="Musik Latar"
         onClick={onToggleMusic}
-        className="fixed bottom-20 right-4 z-40 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-gold-champagne/60 bg-sage-darker/90 text-gold-light shadow-nav backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:right-6"
+        className="fixed bottom-20 right-4 z-40 flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-gold-champagne/60 bg-ink-deep/90 text-gold-light shadow-nav backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:right-6"
       >
         <span
           id="music-disc-icon"
@@ -116,7 +116,7 @@ export default function Chrome({ playing, onToggleMusic, toast }: Props) {
 
       <nav
         aria-label="Navigasi Undangan"
-        className="fixed bottom-4 left-1/2 z-40 w-[92%] max-w-md -translate-x-1/2 rounded-full border border-gold-champagne/35 bg-sage-darker/85 px-2 py-1.5 shadow-nav backdrop-blur-lg"
+        className="fixed bottom-4 left-1/2 z-40 w-[92%] max-w-md -translate-x-1/2 rounded-full border border-gold-champagne/35 bg-ink-deep/85 px-2 py-1.5 shadow-nav backdrop-blur-lg"
       >
         <ul className="grid grid-cols-5 items-center text-center">
           {NAV.map((item) => {
@@ -160,7 +160,7 @@ export default function Chrome({ playing, onToggleMusic, toast }: Props) {
           toast ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0"
         }`}
       >
-        <div className="flex items-center gap-2.5 whitespace-nowrap rounded-full border border-gold-champagne/60 bg-sage-darker px-5 py-3 text-xs font-medium text-ivory-base shadow-2xl sm:text-sm">
+        <div className="flex items-center gap-2.5 whitespace-nowrap rounded-full border border-gold-champagne/60 bg-ink-deep px-5 py-3 text-xs font-medium text-ivory-base shadow-2xl sm:text-sm">
           <svg
             className="h-4 w-4 shrink-0 text-gold-light"
             viewBox="0 0 24 24"

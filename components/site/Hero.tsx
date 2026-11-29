@@ -70,7 +70,7 @@ export default function Hero({ opened }: Props) {
       }`}
     >
       <Image
-        src="/images/new/Playful Peace Sign Couple Portrait.png"
+        src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-stands-close.jpg"
         alt=""
         aria-hidden="true"
         fill
@@ -79,10 +79,10 @@ export default function Hero({ opened }: Props) {
         className="hero-parallax-bg pointer-events-none -z-10 object-cover object-top opacity-45 blur-[1px]"
       />
       <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-ivory-base/45 via-ivory-base/75 to-ivory-base" />
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-sage-mist/25 via-transparent to-blush-sunset/25" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-ink-mist/25 via-transparent to-cream/25" />
 
       <svg
-        className="pointer-events-none absolute -left-8 -top-6 h-44 w-44 animate-float text-sage-soft/15"
+        className="pointer-events-none absolute -left-8 -top-6 h-44 w-44 animate-float text-ink-soft/15"
         viewBox="0 0 200 200"
         fill="currentColor"
         aria-hidden="true"
@@ -111,31 +111,31 @@ export default function Hero({ opened }: Props) {
 
         <Reveal className="hero-enter relative mx-auto mb-8 max-w-xs sm:max-w-sm">
           <div className="absolute -inset-2.5 rounded-[9999px_9999px_1.25rem_1.25rem] border border-gold-champagne/55" />
-          <div className="arch-frame relative aspect-[3/4] overflow-hidden bg-sage-mist shadow-luxury">
+          <div className="arch-frame relative aspect-[3/4] overflow-hidden bg-ink-mist shadow-luxury">
             <Image
-              src="/images/new/Playful Poke Selfie Against Sage Green.png"
-              alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama di bilik foto"
+              src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-ubah-posenya-agar-lebi.jpg"
+              alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama dalam busana adat hitam"
               fill
               sizes="(max-width: 640px) 80vw, 384px"
               className="parallax-photo object-cover object-top"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-sage-darker/35 via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-ink-deep/35 via-transparent to-transparent" />
           </div>
           <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-gold-champagne/40 bg-ivory-card px-5 py-2 shadow-md">
-            <span className="font-serif text-base font-semibold italic text-sage-deep sm:text-lg">
+            <span className="font-serif text-base font-semibold italic text-ink sm:text-lg">
               {wedding.dateShort}
             </span>
           </div>
         </Reveal>
 
         <Reveal className="hero-enter mt-10">
-          <h2 className="font-script text-5xl leading-tight text-sage-deep sm:text-7xl">
+          <h2 className="font-script text-5xl leading-tight text-ink sm:text-7xl">
             {wedding.monogram.groom} &amp; {wedding.monogram.bride}
           </h2>
-          <p className="mt-1 font-serif text-xl font-medium tracking-wide text-sage-soft sm:text-2xl">
+          <p className="mt-1 font-serif text-xl font-medium tracking-wide text-ink-soft sm:text-2xl">
             {wedding.groom.fullName} &amp; {wedding.bride.fullName}
           </p>
-          <p className="mx-auto mt-3 max-w-md text-xs leading-relaxed text-sage-soft/90 sm:pr-0 sm:text-sm">
+          <p className="mx-auto mt-3 max-w-md text-xs leading-relaxed text-ink-soft/90 sm:pr-0 sm:text-sm">
             Kami memohon doa restu serta kehadiran Bapak/Ibu/Saudara/i untuk
             menjadi saksi ikrar suci pernikahan kami pada:
           </p>
@@ -154,12 +154,12 @@ export default function Hero({ opened }: Props) {
                 <span
                   key={unit.value}
                   className={`digit-flip block font-serif text-2xl font-bold sm:text-4xl ${
-                    unit.gold ? "text-gold-champagne" : "text-sage-deep"
+                    unit.gold ? "text-gold-champagne" : "text-ink"
                   }`}
                 >
                   {pad(unit.value)}
                 </span>
-                <span className="mt-1 block text-[11px] uppercase tracking-widest text-sage-soft">
+                <span className="mt-1 block text-[11px] uppercase tracking-widest text-ink-soft">
                   {unit.label}
                 </span>
               </div>
@@ -172,7 +172,7 @@ export default function Hero({ opened }: Props) {
               href={calendarUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-sage-deep px-6 py-3 text-xs font-medium text-ivory-base shadow-md transition-all duration-300 hover:bg-sage-darker sm:text-sm"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 text-xs font-medium text-ivory-base shadow-md transition-all duration-300 hover:bg-ink-deep sm:text-sm"
             >
               <svg
                 className="h-4 w-4 text-gold-light"

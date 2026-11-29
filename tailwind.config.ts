@@ -9,26 +9,32 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        sage: {
-          deep: "#2D4739",
-          darker: "#1E3228",
-          soft: "#5C7A6B",
-          light: "#8BA698",
-          mist: "#E6ECE8",
+        /**
+         * Palet mengikuti foto pengantin: beludru hitam, sulaman emas,
+         * kain gading, dan bunga putih.
+         * ink      — teks utama & permukaan gelap
+         * ink-deep — permukaan tergelap (sampul, navigasi, lightbox)
+         */
+        ink: {
+          DEFAULT: "#1B1613",
+          deep: "#0C0A09",
+          soft: "#6E6157",
+          light: "#A99C8B",
+          mist: "#EBE4D8",
         },
         ivory: {
-          base: "#FAF8F5",
-          warm: "#F3EFEA",
-          card: "#FFFFFF",
+          base: "#FAF7F1",
+          warm: "#F2ECE1",
+          card: "#FFFDF8",
         },
         gold: {
-          champagne: "#C5A059",
-          light: "#DFC48C",
-          dark: "#9E7B38",
+          champagne: "#C6A15A",
+          light: "#E0C68F",
+          dark: "#97722F",
         },
-        blush: {
-          sunset: "#F6EAE8",
-          soft: "#EBD7D4",
+        cream: {
+          DEFAULT: "#F3E8D6",
+          soft: "#E5D3B8",
         },
       },
       fontFamily: {
@@ -38,9 +44,9 @@ const config: Config = {
         arabic: ["var(--ff-arabic)", "serif"],
       },
       boxShadow: {
-        luxury: "0 20px 50px -15px rgba(45, 71, 57, 0.12)",
-        "gold-glow": "0 10px 30px -5px rgba(197, 160, 89, 0.35)",
-        nav: "0 10px 35px -5px rgba(30, 50, 40, 0.25)",
+        luxury: "0 20px 50px -15px rgba(27, 22, 19, 0.14)",
+        "gold-glow": "0 10px 30px -5px rgba(198, 161, 90, 0.38)",
+        nav: "0 10px 35px -5px rgba(12, 10, 9, 0.35)",
       },
     },
   },

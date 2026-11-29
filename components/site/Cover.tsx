@@ -19,20 +19,20 @@ export default function Cover({ guest, opened, gone, onOpen }: Props) {
       id="opening-cover"
       aria-hidden={opened || undefined}
       inert={opened || undefined}
-      className={`cover-curtain fixed inset-0 z-50 flex flex-col items-center justify-between overflow-hidden bg-sage-darker px-6 py-10 text-center sm:py-14 ${opened ? "opened" : ""
+      className={`cover-curtain fixed inset-0 z-50 flex flex-col items-center justify-between overflow-hidden bg-ink-deep px-6 py-10 text-center sm:py-14 ${opened ? "opened" : ""
         }`}
       style={gone ? { display: "none" } : undefined}
     >
       <Image
-        src="/images/new/Cool Minimalist Couple Portrait.png"
-        alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama"
+        src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in.jpg"
+        alt="Muhammad Mirza Fahlefi dan Ira Rahmawati dalam balutan busana adat hitam"
         fill
         priority
         sizes="100vw"
-        className="scale-105 object-cover object-[45%_32%]"
+        className="scale-105 object-cover object-[55%_32%]"
       />
 
-      <div className="absolute inset-0 bg-gradient-to-b from-sage-darker/60 via-sage-deep/55 to-sage-darker/95" />
+      <div className="absolute inset-0 bg-gradient-to-b from-ink-deep/60 via-ink/55 to-ink-deep/95" />
       <div className="pointer-events-none absolute inset-4 rounded-b-3xl rounded-t-full border border-gold-champagne/35 sm:inset-8" />
 
       <div className="relative z-10 mt-4 flex flex-col items-center sm:mt-6">
@@ -101,7 +101,7 @@ export default function Cover({ guest, opened, gone, onOpen }: Props) {
             id="open-invitation-btn"
             type="button"
             onClick={onOpen}
-            className="mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-gold-champagne via-gold-light to-gold-champagne px-6 py-3.5 text-sm font-semibold text-sage-darker shadow-gold-glow transition-all duration-300 hover:brightness-105 active:scale-[0.98]"
+            className="mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-gold-champagne via-gold-light to-gold-champagne px-6 py-3.5 text-sm font-semibold text-ink-deep shadow-gold-glow transition-all duration-300 hover:brightness-105 active:scale-[0.98]"
           >
             <svg
               className="h-4 w-4"

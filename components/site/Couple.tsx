@@ -22,13 +22,13 @@ export default function Couple() {
   const people = [
     {
       label: "Mempelai Pria",
-      badge: "bg-sage-mist/70 text-sage-soft",
+      badge: "bg-ink-mist/70 text-ink-soft",
       person: wedding.groom,
       heart: false,
     },
     {
       label: "Mempelai Wanita",
-      badge: "bg-blush-sunset text-sage-deep",
+      badge: "bg-cream text-ink",
       person: wedding.bride,
       heart: true,
     },
@@ -38,13 +38,13 @@ export default function Couple() {
     <section id="mempelai" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-4xl">
         <Reveal className="mx-auto mb-12 max-w-xl text-center">
-          <p className="mb-2 font-arabic text-xl text-sage-deep sm:text-2xl">
+          <p className="mb-2 font-arabic text-xl text-ink sm:text-2xl">
             بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
           </p>
-          <h2 className="font-serif text-3xl font-semibold text-sage-deep sm:text-4xl">
+          <h2 className="font-serif text-3xl font-semibold text-ink sm:text-4xl">
             Assalamu’alaikum Warahmatullahi Wabarakatuh
           </h2>
-          <p className="mt-3 text-xs leading-relaxed text-sage-soft sm:text-sm">
+          <p className="mt-3 text-xs leading-relaxed text-ink-soft sm:text-sm">
             Maha Suci Allah yang telah menciptakan makhluk-Nya
             berpasang-pasangan. Ya Allah, perkenankanlah kami merangkaikan kasih
             sayang yang Kau ciptakan di antara putra-putri kami:
@@ -77,7 +77,7 @@ export default function Couple() {
                   >
                     {label}
                   </span>
-                  <h3 className="font-serif text-2xl font-bold text-sage-deep sm:text-3xl">
+                  <h3 className="font-serif text-2xl font-bold text-ink sm:text-3xl">
                     {person.fullName}
                   </h3>
                   <p className="mt-0.5 font-script text-2xl text-gold-champagne">
@@ -86,15 +86,15 @@ export default function Couple() {
 
                   <div className="mx-auto my-4 h-px w-12 bg-gold-champagne/50" />
 
-                  <p className="text-xs leading-relaxed text-sage-soft sm:text-sm">
+                  <p className="text-xs leading-relaxed text-ink-soft sm:text-sm">
                     {person.order}
                     <br />
-                    <span className="font-semibold text-sage-deep">
+                    <span className="font-semibold text-ink">
                       {person.father}
                     </span>
                     <br />
                     &amp;{" "}
-                    <span className="font-semibold text-sage-deep">
+                    <span className="font-semibold text-ink">
                       {person.mother}
                     </span>
                   </p>
@@ -105,7 +105,7 @@ export default function Couple() {
                     href={`https://instagram.com/${person.instagram}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full border border-sage-soft/25 bg-ivory-warm px-4 py-2 text-xs font-medium text-sage-deep transition-colors duration-300 hover:bg-sage-deep hover:text-ivory-base"
+                    className="inline-flex items-center gap-2 rounded-full border border-ink-soft/25 bg-ivory-warm px-4 py-2 text-xs font-medium text-ink transition-colors duration-300 hover:bg-ink hover:text-ivory-base"
                   >
                     <InstagramIcon />
                     <span>@{person.instagram}</span>
@@ -116,13 +116,13 @@ export default function Couple() {
           ))}
         </div>
 
-        <Reveal className="mt-12 rounded-3xl border border-gold-champagne/25 bg-gradient-to-br from-blush-sunset/70 via-ivory-card to-sage-mist/60 p-5 shadow-luxury sm:p-8">
+        <Reveal className="mt-12 rounded-3xl border border-gold-champagne/25 bg-gradient-to-br from-cream/70 via-ivory-card to-ink-mist/60 p-5 shadow-luxury sm:p-8">
           <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-12">
             <div className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-md">
                 <Image
-                  src="/images/new/Playful Couple Portrait in Sage Green.png"
-                  alt="Momen hangat Mirza dan Ira di bilik foto"
+                  src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in.jpg"
+                  alt="Momen hangat Mirza dan Ira dalam busana adat hitam"
                   fill
                   sizes="(max-width: 768px) 100vw, 440px"
                   className="parallax-photo-soft object-cover object-top"
@@ -133,13 +133,13 @@ export default function Couple() {
               <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-gold-dark">
                 Kisah &amp; Harapan
               </span>
-              <h3 className="mt-2 font-serif text-2xl font-semibold text-sage-deep sm:text-3xl">
+              <h3 className="mt-2 font-serif text-2xl font-semibold text-ink sm:text-3xl">
                 {wedding.story.title}
               </h3>
-              <p className="mt-3 text-xs leading-relaxed text-sage-soft sm:text-sm">
+              <p className="mt-3 text-xs leading-relaxed text-ink-soft sm:text-sm">
                 {wedding.story.text}
               </p>
-              <div className="mt-5 inline-flex items-center gap-3 font-serif text-base italic text-sage-deep">
+              <div className="mt-5 inline-flex items-center gap-3 font-serif text-base italic text-ink">
                 <span className="h-px w-8 bg-gold-champagne" />
                 <span>
                   {wedding.monogram.groom} &amp; {wedding.monogram.bride}

@@ -11,16 +11,16 @@ html {
 }
 
 body {
-  background-color: #faf8f5;
-  color: #2d4739;
+  background-color: #faf7f1;
+  color: #1b1613;
   font-family: var(--ff-sans), system-ui, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background: rgba(197, 160, 89, 0.28);
-  color: #2d4739;
+  background: rgba(198, 161, 90, 0.28);
+  color: #1b1613;
 }
 
 .is-locked {
@@ -29,17 +29,17 @@ body {
 
 /* ── Botanical paper texture ─────────────────────────────────────── */
 .bg-botanical-pattern {
-  background-color: #faf8f5;
+  background-color: #faf7f1;
   background-image:
-    radial-gradient(circle at 15% 20%, rgba(197, 160, 89, 0.06) 0%, transparent 45%),
-    radial-gradient(circle at 85% 75%, rgba(92, 122, 107, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 50% 50%, rgba(246, 234, 232, 0.45) 0%, transparent 70%);
+    radial-gradient(circle at 15% 20%, rgba(198, 161, 90, 0.07) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(27, 22, 19, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(243, 232, 214, 0.55) 0%, transparent 70%);
 }
 
 /* ── Scrollbar ───────────────────────────────────────────────────── */
 .custom-scrollbar {
   scrollbar-width: thin;
-  scrollbar-color: #c5a059 #f3efea;
+  scrollbar-color: #c6a15a #f2ece1;
 }
 
 .custom-scrollbar::-webkit-scrollbar {
@@ -47,12 +47,12 @@ body {
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: #f3efea;
+  background: #f2ece1;
   border-radius: 9999px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background: #c5a059;
+  background: #c6a15a;
   border-radius: 9999px;
 }
 
@@ -295,7 +295,7 @@ dialog.lightbox {
   margin: 0;
   padding: 0;
   border: 0;
-  background: rgba(30, 50, 40, 0.96);
+  background: rgba(12, 10, 9, 0.96);
   color: inherit;
   opacity: 0;
   transform: scale(0.985);
@@ -325,7 +325,7 @@ dialog.lightbox[open] {
 }
 
 dialog.lightbox::backdrop {
-  background: rgba(30, 50, 40, 0);
+  background: rgba(12, 10, 9, 0);
   backdrop-filter: blur(10px);
   overflow: hidden;
   overscroll-behavior: contain;
@@ -336,12 +336,12 @@ dialog.lightbox::backdrop {
 }
 
 dialog.lightbox[open]::backdrop {
-  background: rgba(30, 50, 40, 0.94);
+  background: rgba(12, 10, 9, 0.94);
 }
 
 @starting-style {
   dialog.lightbox[open]::backdrop {
-    background: rgba(30, 50, 40, 0);
+    background: rgba(12, 10, 9, 0);
   }
 }
 

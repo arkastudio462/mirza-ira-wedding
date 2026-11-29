@@ -21,7 +21,7 @@ const ATTENDANCE: { value: Attendance; label: string; active: string }[] = [
   {
     value: "hadir",
     label: "Hadir",
-    active: "peer-checked:bg-sage-deep peer-checked:text-ivory-base peer-checked:border-sage-deep",
+    active: "peer-checked:bg-ink peer-checked:text-ivory-base peer-checked:border-ink",
   },
   {
     value: "ragu",
@@ -274,10 +274,10 @@ export default function Wishes({ guest, notify }: Props) {
           <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-dark">
             RSVP &amp; Wishes
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-semibold text-sage-deep sm:text-5xl">
+          <h2 className="mt-2 font-serif text-3xl font-semibold text-ink sm:text-5xl">
             Konfirmasi Kehadiran &amp; Doa Restu
           </h2>
-          <p className="mt-2 text-xs leading-relaxed text-sage-soft sm:text-sm">
+          <p className="mt-2 text-xs leading-relaxed text-ink-soft sm:text-sm">
             Kirimkan konfirmasi kehadiran serta untaian doa terbaik untuk
             perjalanan baru kami.
           </p>
@@ -288,7 +288,7 @@ export default function Wishes({ guest, notify }: Props) {
             <div>
               <label
                 htmlFor="rsvp-name"
-                className="mb-2 block text-xs font-semibold uppercase tracking-wider text-sage-deep"
+                className="mb-2 block text-xs font-semibold uppercase tracking-wider text-ink"
               >
                 Nama Lengkap <span className="text-rose-500">*</span>
               </label>
@@ -303,7 +303,7 @@ export default function Wishes({ guest, notify }: Props) {
                 onChange={(event) => setNama(event.target.value)}
                 placeholder="Masukkan nama Anda"
                 aria-invalid={Boolean(errors.nama)}
-                className="w-full rounded-2xl border border-sage-soft/30 bg-ivory-base px-4 py-3 text-sm text-sage-deep transition placeholder:text-sage-soft/50 focus:border-gold-champagne focus:outline-none focus:ring-2 focus:ring-gold-champagne/20"
+                className="w-full rounded-2xl border border-ink-soft/30 bg-ivory-base px-4 py-3 text-sm text-ink transition placeholder:text-ink-soft/50 focus:border-gold-champagne focus:outline-none focus:ring-2 focus:ring-gold-champagne/20"
               />
               {errors.nama && (
                 <p className="mt-1 text-xs text-rose-600">{errors.nama}</p>
@@ -311,7 +311,7 @@ export default function Wishes({ guest, notify }: Props) {
             </div>
 
             <div>
-              <span className="mb-2 block text-xs font-semibold uppercase tracking-wider text-sage-deep">
+              <span className="mb-2 block text-xs font-semibold uppercase tracking-wider text-ink">
                 Konfirmasi Kehadiran
               </span>
               <div className="grid grid-cols-3 gap-2.5">
@@ -326,7 +326,7 @@ export default function Wishes({ guest, notify }: Props) {
                       className="peer sr-only"
                     />
                     <span
-                      className={`block rounded-2xl border border-sage-soft/30 bg-ivory-base px-2 py-2.5 text-center text-xs font-medium text-sage-soft transition sm:text-sm ${option.active}`}
+                      className={`block rounded-2xl border border-ink-soft/30 bg-ivory-base px-2 py-2.5 text-center text-xs font-medium text-ink-soft transition sm:text-sm ${option.active}`}
                     >
                       {option.label}
                     </span>
@@ -344,7 +344,7 @@ export default function Wishes({ guest, notify }: Props) {
             >
               <label
                 htmlFor="rsvp-guests"
-                className="mb-2 block text-xs font-semibold uppercase tracking-wider text-sage-deep"
+                className="mb-2 block text-xs font-semibold uppercase tracking-wider text-ink"
               >
                 Jumlah Tamu
               </label>
@@ -353,7 +353,7 @@ export default function Wishes({ guest, notify }: Props) {
                 name="guests"
                 value={jumlah}
                 onChange={(event) => setJumlah(Number(event.target.value))}
-                className="w-full rounded-2xl border border-sage-soft/30 bg-ivory-base px-4 py-3 text-sm text-sage-deep transition focus:border-gold-champagne focus:outline-none focus:ring-2 focus:ring-gold-champagne/20"
+                className="w-full rounded-2xl border border-ink-soft/30 bg-ivory-base px-4 py-3 text-sm text-ink transition focus:border-gold-champagne focus:outline-none focus:ring-2 focus:ring-gold-champagne/20"
               >
                 {Array.from({ length: 10 }, (_, index) => index + 1).map(
                   (count) => (
@@ -368,7 +368,7 @@ export default function Wishes({ guest, notify }: Props) {
             <div>
               <label
                 htmlFor="rsvp-message"
-                className="mb-2 block text-xs font-semibold uppercase tracking-wider text-sage-deep"
+                className="mb-2 block text-xs font-semibold uppercase tracking-wider text-ink"
               >
                 Ucapan &amp; Doa <span className="text-rose-500">*</span>
               </label>
@@ -382,7 +382,7 @@ export default function Wishes({ guest, notify }: Props) {
                 onChange={(event) => setPesan(event.target.value)}
                 placeholder="Tuliskan ucapan selamat & doa terbaik untuk Mirza & Ira..."
                 aria-invalid={Boolean(errors.pesan)}
-                className="w-full resize-none rounded-2xl border border-sage-soft/30 bg-ivory-base px-4 py-3 text-sm text-sage-deep transition placeholder:text-sage-soft/50 focus:border-gold-champagne focus:outline-none focus:ring-2 focus:ring-gold-champagne/20"
+                className="w-full resize-none rounded-2xl border border-ink-soft/30 bg-ivory-base px-4 py-3 text-sm text-ink transition placeholder:text-ink-soft/50 focus:border-gold-champagne focus:outline-none focus:ring-2 focus:ring-gold-champagne/20"
               />
               <div className="mt-1 flex items-start justify-between gap-3">
                 {errors.pesan ? (
@@ -390,7 +390,7 @@ export default function Wishes({ guest, notify }: Props) {
                 ) : (
                   <span />
                 )}
-                <span className="ml-auto text-[10px] text-sage-soft/70">
+                <span className="ml-auto text-[10px] text-ink-soft/70">
                   {pesan.length}/600
                 </span>
               </div>
@@ -399,7 +399,7 @@ export default function Wishes({ guest, notify }: Props) {
             <button
               type="submit"
               disabled={sending}
-              className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-gradient-to-r from-sage-deep to-sage-darker px-6 py-3.5 text-sm font-semibold text-ivory-base shadow-luxury transition-all duration-300 hover:brightness-110 active:scale-[0.99] disabled:cursor-wait disabled:opacity-70"
+              className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-gradient-to-r from-ink to-ink-deep px-6 py-3.5 text-sm font-semibold text-ivory-base shadow-luxury transition-all duration-300 hover:brightness-110 active:scale-[0.99] disabled:cursor-wait disabled:opacity-70"
             >
               <svg
                 className="h-4 w-4 text-gold-light"
@@ -418,24 +418,24 @@ export default function Wishes({ guest, notify }: Props) {
             </button>
 
             {!isSupabaseReady && (
-              <p className="text-center text-[10px] leading-relaxed text-sage-soft/80">
+              <p className="text-center text-[10px] leading-relaxed text-ink-soft/80">
                 Mode demo: ucapan tersimpan di perangkat ini. Hubungkan Supabase
                 agar tersimpan permanen dan tampil untuk semua tamu.
               </p>
             )}
           </form>
 
-          <div className="mt-8 flex items-center justify-between border-t border-sage-soft/15 pt-6">
-            <h3 className="font-serif text-xl font-bold text-sage-deep">
+          <div className="mt-8 flex items-center justify-between border-t border-ink-soft/15 pt-6">
+            <h3 className="font-serif text-xl font-bold text-ink">
               Untaian Doa Tamu
             </h3>
-            <span className="rounded-full bg-sage-mist px-3 py-1 text-xs font-semibold text-sage-deep">
+            <span className="rounded-full bg-ink-mist px-3 py-1 text-xs font-semibold text-ink">
               {wishes.length} Ucapan
             </span>
           </div>
 
           {notice && (
-            <p className="mt-3 rounded-2xl border border-gold-champagne/30 bg-ivory-warm px-4 py-3 text-xs leading-relaxed text-sage-soft">
+            <p className="mt-3 rounded-2xl border border-gold-champagne/30 bg-ivory-warm px-4 py-3 text-xs leading-relaxed text-ink-soft">
               {notice}
             </p>
           )}
@@ -449,22 +449,22 @@ export default function Wishes({ guest, notify }: Props) {
               Array.from({ length: 3 }).map((_, index) => (
                 <div
                   key={index}
-                  className="animate-pulse rounded-2xl border border-sage-soft/20 bg-ivory-base p-4 sm:p-5"
+                  className="animate-pulse rounded-2xl border border-ink-soft/20 bg-ivory-base p-4 sm:p-5"
                 >
                   <div className="mb-3 flex items-center gap-2">
-                    <span className="h-8 w-8 rounded-full bg-sage-mist" />
-                    <span className="h-3 w-32 rounded bg-sage-mist" />
+                    <span className="h-8 w-8 rounded-full bg-ink-mist" />
+                    <span className="h-3 w-32 rounded bg-ink-mist" />
                   </div>
-                  <div className="h-3 w-full rounded bg-sage-mist" />
-                  <div className="mt-2 h-3 w-2/3 rounded bg-sage-mist" />
+                  <div className="h-3 w-full rounded bg-ink-mist" />
+                  <div className="mt-2 h-3 w-2/3 rounded bg-ink-mist" />
                 </div>
               ))
             ) : wishes.length === 0 ? (
-              <div className="rounded-2xl border border-dashed border-sage-soft/30 px-4 py-10 text-center">
-                <p className="font-serif text-lg text-sage-deep">
+              <div className="rounded-2xl border border-dashed border-ink-soft/30 px-4 py-10 text-center">
+                <p className="font-serif text-lg text-ink">
                   Belum ada ucapan.
                 </p>
-                <p className="mt-1 text-xs text-sage-soft">
+                <p className="mt-1 text-xs text-ink-soft">
                   Jadilah yang pertama mengirimkan doa untuk kami.
                 </p>
               </div>
@@ -476,7 +476,7 @@ export default function Wishes({ guest, notify }: Props) {
                   ? "bg-rose-100 text-rose-800"
                   : ragu
                     ? "bg-amber-100 text-amber-800"
-                    : "bg-sage-mist text-sage-deep";
+                    : "bg-ink-mist text-ink";
                 const guestLabel = absent
                   ? ""
                   : ` • ${wish.jumlah_tamu} Tamu`;
@@ -484,18 +484,18 @@ export default function Wishes({ guest, notify }: Props) {
                 return (
                   <article
                     key={wish.id}
-                    className="rounded-2xl border border-sage-soft/20 bg-ivory-base p-4 sm:p-5"
+                    className="rounded-2xl border border-ink-soft/20 bg-ivory-base p-4 sm:p-5"
                   >
                     <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                       <div className="flex items-center gap-2">
-                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-deep font-serif text-sm font-bold text-gold-light">
+                        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink font-serif text-sm font-bold text-gold-light">
                           {wish.nama.trim().charAt(0).toUpperCase()}
                         </div>
                         <div>
-                          <h4 className="text-xs font-semibold leading-tight text-sage-deep sm:text-sm">
+                          <h4 className="text-xs font-semibold leading-tight text-ink sm:text-sm">
                             {wish.nama}
                           </h4>
-                          <span className="text-[10px] text-sage-soft">
+                          <span className="text-[10px] text-ink-soft">
                             {timeAgo(wish.created_at)}
                             {guestLabel}
                           </span>
@@ -511,7 +511,7 @@ export default function Wishes({ guest, notify }: Props) {
                             : "Hadir"}
                       </span>
                     </div>
-                    <p className="mt-1 text-xs leading-relaxed text-sage-deep/90 sm:text-sm">
+                    <p className="mt-1 text-xs leading-relaxed text-ink/90 sm:text-sm">
                       {wish.pesan}
                     </p>
                   </article>

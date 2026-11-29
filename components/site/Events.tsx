@@ -61,10 +61,10 @@ export default function Events() {
   return (
     <section
       id="acara"
-      className="relative overflow-hidden bg-sage-deep px-4 py-16 text-ivory-base sm:px-6 sm:py-24"
+      className="relative overflow-hidden bg-ink px-4 py-16 text-ivory-base sm:px-6 sm:py-24"
     >
       <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-gold-champagne/10 blur-2xl" />
-      <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-sage-soft/20 blur-2xl" />
+      <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-ink-soft/20 blur-2xl" />
 
       <div className="relative z-10 mx-auto max-w-4xl">
         <Reveal className="mx-auto mb-12 max-w-xl text-center">
@@ -83,13 +83,13 @@ export default function Events() {
         <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2">
           {events.map((event, index) => (
             <Reveal key={event.title} className="h-full" delay={index * 120}>
-              <Tilt className="flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-gold-champagne/40 bg-ivory-base p-7 text-center text-sage-deep shadow-2xl sm:p-9">
+              <Tilt className="flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-gold-champagne/40 bg-ivory-base p-7 text-center text-ink shadow-2xl sm:p-9">
                 <div>
                   <div
                     className={`mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl ${
                       event.icon === "rings"
-                        ? "bg-sage-mist/80"
-                        : "bg-blush-sunset"
+                        ? "bg-ink-mist/80"
+                        : "bg-cream"
                     }`}
                   >
                     {event.icon === "rings" ? (
@@ -121,27 +121,27 @@ export default function Events() {
                     )}
                   </div>
 
-                  <h3 className="font-serif text-2xl font-bold text-sage-deep sm:text-3xl">
+                  <h3 className="font-serif text-2xl font-bold text-ink sm:text-3xl">
                     {event.title}
                   </h3>
                   <div className="mx-auto my-4 h-0.5 w-12 bg-gold-champagne" />
 
                   <div className="space-y-2.5 text-sm">
-                    <p className="flex items-center justify-center gap-2 font-semibold text-sage-deep">
+                    <p className="flex items-center justify-center gap-2 font-semibold text-ink">
                       <CalendarIcon />
                       <span>{wedding.dateLabel}</span>
                     </p>
-                    <p className="flex items-center justify-center gap-2 font-medium text-sage-soft">
+                    <p className="flex items-center justify-center gap-2 font-medium text-ink-soft">
                       <ClockIcon />
                       <span>{event.time}</span>
                     </p>
                   </div>
 
-                  <div className="mt-5 border-t border-sage-soft/15 pt-5">
-                    <p className="font-serif text-lg font-bold text-sage-deep">
+                  <div className="mt-5 border-t border-ink-soft/15 pt-5">
+                    <p className="font-serif text-lg font-bold text-ink">
                       {event.venue}
                     </p>
-                    <p className="mt-1 text-xs leading-relaxed text-sage-soft">
+                    <p className="mt-1 text-xs leading-relaxed text-ink-soft">
                       {event.address}
                     </p>
                   </div>
@@ -154,7 +154,7 @@ export default function Events() {
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-sage-deep px-6 py-3 text-xs font-medium text-ivory-base transition-colors duration-300 hover:bg-sage-darker sm:w-auto sm:text-sm"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 text-xs font-medium text-ivory-base transition-colors duration-300 hover:bg-ink-deep sm:w-auto sm:text-sm"
                   >
                     <PinIcon />
                     <span>Lihat Lokasi Maps</span>

@@ -59,13 +59,13 @@ export const wedding = {
       bank: "BANK BCA",
       number: "0670539563",
       holder: "Muhammad Mirza Fahlefi",
-      color: "from-sage-deep via-sage-darker to-[#17271F]",
+      color: "from-ink via-ink-deep to-[#241B10]",
     },
     {
       bank: "BANK ALADIN",
       number: "50699963200",
       holder: "Ira Rahmawati",
-      color: "from-[#3B5949] via-sage-deep to-sage-darker",
+      color: "from-[#3A2E22] via-ink to-ink-deep",
     },
   ],
 

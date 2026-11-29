@@ -16,11 +16,11 @@ export default function Quote() {
           <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-12">
             <div className="flex justify-center md:col-span-5">
               <div className="relative aspect-[3/4] w-56 sm:w-64">
-                <div className="absolute -inset-2 rounded-[9999px_9999px_1.25rem_1.25rem] border border-sage-soft/30" />
+                <div className="absolute -inset-2 rounded-[9999px_9999px_1.25rem_1.25rem] border border-ink-soft/30" />
                 <div className="arch-frame relative h-full w-full overflow-hidden shadow-md">
                   <Image
-                    src="/images/new/Flash-Lit Duo Against Sage Green.png"
-                    alt="Mirza dan Ira berfoto bersama"
+                    src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-create-a-full-body-lux.jpg"
+                    alt="Mirza dan Ira berfoto bersama dalam busana adat hitam"
                     fill
                     sizes="(max-width: 640px) 224px, 256px"
                     className="parallax-photo-soft object-cover object-top"
@@ -39,7 +39,7 @@ export default function Quote() {
                 >
                   <path d="M12 2C9 7 4 9 4 14a8 8 0 0016 0c0-5-5-7-8-12zm0 16a4 4 0 01-4-4c0-2.5 2-4.2 4-7.2 2 3 4 4.7 4 7.2a4 4 0 01-4 4z" />
                 </svg>
-                <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-sage-soft">
+                <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-ink-soft">
                   Tanda Kebesaran-Nya
                 </span>
               </div>
@@ -47,12 +47,12 @@ export default function Quote() {
               <p
                 dir="rtl"
                 lang="ar"
-                className="my-4 text-center font-arabic text-2xl leading-[2.1] text-sage-deep sm:text-3xl md:text-right"
+                className="my-4 text-center font-arabic text-2xl leading-[2.1] text-ink sm:text-3xl md:text-right"
               >
                 {ARABIC}
               </p>
 
-              <blockquote className="border-l-2 border-gold-champagne pl-4 text-left font-serif text-base italic leading-relaxed text-sage-deep/90 sm:text-lg">
+              <blockquote className="border-l-2 border-gold-champagne pl-4 text-left font-serif text-base italic leading-relaxed text-ink/90 sm:text-lg">
                 “{wedding.quote.text}”
               </blockquote>
 

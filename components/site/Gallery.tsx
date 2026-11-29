@@ -6,50 +6,50 @@ import Reveal from "./Reveal";
 
 const PHOTOS = [
   {
-    src: "/images/new/Playful Couple Portrait in Sage Green.png",
-    alt: "Ira memeluk dan mencium pipi Mirza di bilik foto",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-change-the-couple-in-b.jpg",
+    alt: "Mirza dan Ira duduk bersanding dalam balutan busana adat hitam",
     caption: "",
     position: "object-center",
     className: "col-span-2 aspect-[4/3] sm:aspect-[16/9]",
   },
   {
-    src: "/images/new/Playful Couple Selfie on Sage Green.png",
-    alt: "Ira bersandar ke arah Mirza, keduanya menatap kamera",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in.jpg",
+    alt: "Mirza dan Ira berdiri bergandengan tangan di depan dekorasi hitam",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/new/Playful Poke Selfie Against Sage Green.png",
-    alt: "Ira memasang wajah lucu sementara Mirza menunjuk ke arahnya",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-ubah-posenya-agar-lebi.jpg",
+    alt: "Ira menyandarkan tangan ke lengan Mirza, keduanya menatap kamera",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/new/Sage Green Couple Portrait.png",
-    alt: "Ira manyun sementara Mirza menatapnya",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-and-groom-st.jpg",
+    alt: "mirza memegan payung",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/new/Playful Peace Sign Couple Portrait.png",
-    alt: "Mirza dan Ira bergandengan mesra di bilik foto merah",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-stands-close.jpg",
+    alt: "Ira berdiri di samping Mirza yang memegang lentera",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/new/Flash-Lit Duo Against Sage Green.png",
-    alt: "Mirza dan Ira berpose kompak dengan tangan bersedekap",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-pengantin-wanita-bersi.jpg",
+    alt: "Potret mempelai wanita, Ira Rahmawati, dalam busana adat hitam",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/new/Couple Portrait Against Green Wall.png",
-    alt: "Mirza dan Ira bergaya jenaka dengan tangan membentuk cakar",
+    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-pengantin-pria-berdiri.jpg",
+    alt: "Potret mempelai pria, Muhammad Mirza Fahlefi, dalam busana adat hitam",
     caption: "",
     position: "object-center",
     className: "col-span-1 sm:col-span-1 aspect-[3/4]",
@@ -80,10 +80,10 @@ export default function Gallery() {
           <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-dark">
             Our Moments
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-semibold text-sage-deep sm:text-5xl">
+          <h2 className="mt-2 font-serif text-3xl font-semibold text-ink sm:text-5xl">
             Galeri Momen Bahagia
           </h2>
-          <p className="mt-2 text-xs text-sage-soft sm:text-sm">
+          <p className="mt-2 text-xs text-ink-soft sm:text-sm">
             Ketuk foto untuk memperbesar tampilan kenangan indah kami.
           </p>
         </Reveal>
@@ -107,7 +107,7 @@ export default function Gallery() {
                   sizes="(max-width: 640px) 100vw, 768px"
                   className={`object-cover ${item.position} transition-transform duration-700 group-hover:scale-105`}
                 />
-                <span className="absolute inset-0 flex items-end bg-gradient-to-t from-sage-darker/75 via-transparent to-transparent p-4 text-left opacity-80 transition-opacity duration-300 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100">
+                <span className="absolute inset-0 flex items-end bg-gradient-to-t from-ink-deep/75 via-transparent to-transparent p-4 text-left opacity-80 transition-opacity duration-300 sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-visible:opacity-100">
                   <span>
                     <span className="block font-serif text-base font-medium text-white sm:text-lg">
                       {item.caption}
@@ -189,7 +189,7 @@ export default function Gallery() {
               type="button"
               onClick={prev}
               aria-label="Foto sebelumnya"
-              className="absolute left-1 z-10 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-ivory-base/20 bg-sage-darker/80 text-white transition hover:bg-gold-champagne hover:text-sage-darker sm:left-4 sm:h-12 sm:w-12"
+              className="absolute left-1 z-10 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-ivory-base/20 bg-ink-deep/80 text-white transition hover:bg-gold-champagne hover:text-ink-deep sm:left-4 sm:h-12 sm:w-12"
             >
               <svg
                 className="h-5 w-5"
@@ -217,7 +217,7 @@ export default function Gallery() {
               type="button"
               onClick={next}
               aria-label="Foto berikutnya"
-              className="absolute right-1 z-10 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-ivory-base/20 bg-sage-darker/80 text-white transition hover:bg-gold-champagne hover:text-sage-darker sm:right-4 sm:h-12 sm:w-12"
+              className="absolute right-1 z-10 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-ivory-base/20 bg-ink-deep/80 text-white transition hover:bg-gold-champagne hover:text-ink-deep sm:right-4 sm:h-12 sm:w-12"
             >
               <svg
                 className="h-5 w-5"

@@ -89,7 +89,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#2D4739",
+  themeColor: "#0C0A09",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -105,7 +105,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body
-        className="bg-botanical-pattern text-sage-deep selection:bg-gold-champagne/25 selection:text-sage-deep"
+        className="bg-botanical-pattern text-ink selection:bg-gold-champagne/25 selection:text-ink"
         suppressHydrationWarning
       >
         {children}

@@ -72,10 +72,10 @@ export default function Gift({ notify }: Props) {
           <span className="text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-dark">
             Wedding Gift
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-semibold text-sage-deep sm:text-5xl">
+          <h2 className="mt-2 font-serif text-3xl font-semibold text-ink sm:text-5xl">
             Amplop Digital
           </h2>
-          <p className="mx-auto mt-3 max-w-lg text-xs leading-relaxed text-sage-soft sm:text-sm">
+          <p className="mx-auto mt-3 max-w-lg text-xs leading-relaxed text-ink-soft sm:text-sm">
             Doa restu Anda merupakan karunia yang sangat berarti bagi kami.
             Namun jika memberi adalah ungkapan tanda kasih Anda, Anda dapat
             memberi kado secara cashless melalui tautan di bawah ini:
@@ -87,7 +87,7 @@ export default function Gift({ notify }: Props) {
             aria-expanded={open}
             aria-controls="gift-cards-container"
             onClick={() => setOpen((value) => !value)}
-            className="mt-6 inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-sage-deep to-sage-darker px-7 py-3.5 text-xs font-semibold text-ivory-base shadow-luxury transition-all duration-300 hover:brightness-110 sm:text-sm"
+            className="mt-6 inline-flex cursor-pointer items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-ink to-ink-deep px-7 py-3.5 text-xs font-semibold text-ivory-base shadow-luxury transition-all duration-300 hover:brightness-110 sm:text-sm"
           >
             <svg
               className="h-4 w-4 text-gold-light"
@@ -155,7 +155,7 @@ export default function Gift({ notify }: Props) {
                           `Nomor rekening ${bank.bank} berhasil disalin!`,
                         )
                       }
-                      className="mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-ivory-base/20 bg-ivory-base/15 px-4 py-2.5 text-xs font-semibold text-white transition-all duration-300 hover:bg-gold-champagne hover:text-sage-darker"
+                      className="mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-ivory-base/20 bg-ivory-base/15 px-4 py-2.5 text-xs font-semibold text-white transition-all duration-300 hover:bg-gold-champagne hover:text-ink-deep"
                     >
                       {copied === id ? (
                         <svg
@@ -207,10 +207,10 @@ export default function Gift({ notify }: Props) {
                   </svg>
                   <span>Kirim Kado Fisik</span>
                 </div>
-                <p className="text-sm font-semibold text-sage-deep">
+                <p className="text-sm font-semibold text-ink">
                   Penerima: {wedding.giftAddress.name}
                 </p>
-                <p className="mt-0.5 text-xs leading-relaxed text-sage-soft">
+                <p className="mt-0.5 text-xs leading-relaxed text-ink-soft">
                   {wedding.giftAddress.detail}
                 </p>
               </div>
@@ -224,7 +224,7 @@ export default function Gift({ notify }: Props) {
                     "Alamat pengiriman kado berhasil disalin!",
                   )
                 }
-                className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl border border-sage-soft/30 bg-ivory-warm px-4 py-2.5 text-xs font-semibold text-sage-deep transition-colors duration-300 hover:bg-sage-deep hover:text-ivory-base"
+                className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl border border-ink-soft/30 bg-ivory-warm px-4 py-2.5 text-xs font-semibold text-ink transition-colors duration-300 hover:bg-ink hover:text-ivory-base"
               >
                 <svg
                   className="h-3.5 w-3.5"

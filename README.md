@@ -1,6 +1,6 @@
 # Undangan Pernikahan Mirza & Ira
 
-Undangan pernikahan digital berbasis foto untuk **Muhammad Mirza Fahlefi** dan **Ira Rahmawati**. Desain memakai nuansa sage green, ivory, dan gold dengan foto prewedding, ornamen botani, sampul layar penuh, galeri lightbox, amplop digital, serta buku ucapan realtime.
+Undangan pernikahan digital berbasis foto untuk **Muhammad Mirza Fahlefi** dan **Ira Rahmawati**. Desain memakai nuansa hitam beludru, gading, dan emas yang mengikuti foto busana adat hitam, lengkap dengan ornamen botani, sampul layar penuh, galeri lightbox, amplop digital, serta buku ucapan realtime.
 
 - **Framework:** Next.js 16 (App Router) + TypeScript
 - **Styling:** Tailwind CSS 3.4 + sistem desain di `app/globals.css`
@@ -80,31 +80,28 @@ Semua data pernikahan terpusat di **`lib/wedding.ts`**:
 
 Tanggal, venue, rekening, dan kisah saat ini adalah **contoh** — silakan ganti dengan data sebenarnya. Tanggal utama juga dipakai untuk hitung mundur dan tautan Google Calendar.
 
-Foto berada di `public/images/booth/`:
+Foto berada di `public/images/adat/hitam/` (busana adat hitam). Nama berkasnya panjang dan berawalan `img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-`, jadi tabel berikut hanya menulis akhirannya:
 
 | Berkas | Dipakai di |
 | --- | --- |
-| `IMG_20261127_161050.jpg.jpeg` | Sampul pembuka & galeri |
-| `IMG_20261127_160953.jpg.jpeg` | Latar hero & galeri |
-| `IMG_20261127_160735.jpg.jpeg` | Foto utama hero & galeri |
-| `IMG_20261127_161009.jpg.jpeg` | Ayat & galeri |
-| `IMG_20261127_160637.jpg.jpeg` | Kisah & galeri |
-| `IMG_20261127_160819.jpg.jpeg` | Galeri |
-| `IMG_20261127_160911.jpg.jpeg` | Galeri |
-| `IMG_20261127_161009.jpg.jpeg` | Galeri |
-| `IMG_20261127_161037.jpg.jpeg` | Galeri |
-| `IMG_20261127_161141.jpg.jpeg` | Galeri |
+| `…-in.jpg` | Sampul pembuka, kisah, galeri |
+| `…-the-bride-stands-close.jpg` | Latar hero & galeri |
+| `…-ubah-posenya-agar-lebi.jpg` | Foto utama hero, galeri, dan gambar pratinjau tautan |
+| `…-create-a-full-body-lux.jpg` | Ayat & galeri |
+| `…-change-the-couple-in-b.jpg` | Galeri (kartu lebar) |
+| `…-pengantin-wanita-bersi.jpg` | Galeri |
+| `…-pengantin-pria-berdiri.jpg` | Galeri |
 
-Semua foto berukuran portrait 3:4 sehingga pas dengan frame di halaman ini (galeri memakai `aspect-[3/4]`). Sepuluh foto tampil di galeri; lima di antaranya juga dipakai di sampul, hero, ayat, dan kisah. Bila mengganti berkas, perbarui juga nama berkasnya di `components/site/` (Cover, Hero, Quote, Couple, Gallery).
+Semua foto berukuran portrait 3:4 sehingga pas dengan frame di halaman ini (galeri memakai `aspect-[3/4]`). Tujuh foto tampil di galeri; empat di antaranya juga dipakai di sampul, hero, ayat, dan kisah. Bila mengganti berkas, perbarui juga nama berkasnya di `components/site/` (Cover, Hero, Quote, Couple, Gallery).
 
 Musik latar diambil dari `public/audio/musik.mp3`. Ganti berkas itu untuk mengganti lagu; bila ingin nama lain, ubah konstanta `SRC` di `components/useMusic.ts`.
 
 Pengaturan visual ada di:
 
 - `app/globals.css` — warna, tekstur botani, animasi sampul/reveal, dialog, mode cetak, dan `prefers-reduced-motion`.
-- `tailwind.config.ts` — palet `sage`/`ivory`/`gold`/`blush`, keluarga font, dan bayangan.
+- `tailwind.config.ts` — palet `ink`/`ivory`/`gold`/`cream`, keluarga font, dan bayangan.
 - `app/layout.tsx` — metadata, font, dan tema.
-- `app/opengraph-image.jpg` — gambar pratinjau 1200×630 saat tautan dibagikan (potongan dari `public/images/adat/adat-cover.jpg`, teks alternatifnya di `app/opengraph-image.alt.txt`).
+- `app/opengraph-image.jpg` — gambar pratinjau 1200×630 saat tautan dibagikan (potongan dari `public/images/adat/hitam/…-ubah-posenya-agar-lebi.jpg`, teks alternatifnya di `app/opengraph-image.alt.txt`).
 
 ## Animasi
 
