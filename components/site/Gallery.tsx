@@ -6,49 +6,49 @@ import Reveal from "./Reveal";
 
 const PHOTOS = [
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-change-the-couple-in-b.jpg",
+    src: "/images/adat/hitam/2.jpg",
     alt: "Mirza dan Ira duduk bersanding dalam balutan busana adat hitam",
     caption: "",
     position: "object-center",
     className: "col-span-2 aspect-[4/3] sm:aspect-[16/9]",
   },
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in.jpg",
+    src: "/images/adat/hitam/1.jpg",
     alt: "Mirza dan Ira berdiri bergandengan tangan di depan dekorasi hitam",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-ubah-posenya-agar-lebi.jpg",
+    src: "/images/adat/hitam/4.jpg",
     alt: "Ira menyandarkan tangan ke lengan Mirza, keduanya menatap kamera",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-and-groom-st.jpg",
+    src: "/images/adat/hitam/5.jpg",
     alt: "mirza memegan payung",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-stands-close.jpg",
+    src: "/images/adat/hitam/6.jpg",
     alt: "Ira berdiri di samping Mirza yang memegang lentera",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-pengantin-wanita-bersi.jpg",
+    src: "/images/adat/hitam/3.jpg",
     alt: "Potret mempelai wanita, Ira Rahmawati, dalam busana adat hitam",
     caption: "",
     position: "object-center",
     className: "col-span-1 aspect-[3/4]",
   },
   {
-    src: "/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-pengantin-pria-berdiri.jpg",
+    src: "/images/adat/hitam/7.jpg",
     alt: "Potret mempelai pria, Muhammad Mirza Fahlefi, dalam busana adat hitam",
     caption: "",
     position: "object-center",
@@ -104,6 +104,7 @@ export default function Gallery() {
                   src={item.src}
                   alt={item.alt}
                   fill
+                  quality={90}
                   sizes="(max-width: 640px) 100vw, 768px"
                   className={`object-cover ${item.position} transition-transform duration-700 group-hover:scale-105`}
                 />
@@ -209,6 +210,7 @@ export default function Gallery() {
               alt={photo.alt}
               width={1200}
               height={1600}
+              quality={90}
               sizes="(max-width: 1024px) 100vw, 896px"
               className="photo-in max-h-[72vh] w-auto max-w-full rounded-2xl border border-gold-champagne/30 object-contain shadow-2xl"
             />

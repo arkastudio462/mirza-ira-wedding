@@ -24,10 +24,11 @@ export default function Cover({ guest, opened, gone, onOpen }: Props) {
       style={gone ? { display: "none" } : undefined}
     >
       <Image
-        src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in.jpg"
+        src="/images/adat/hitam/1.jpg"
         alt="Muhammad Mirza Fahlefi dan Ira Rahmawati dalam balutan busana adat hitam"
         fill
         priority
+        quality={90}
         sizes="100vw"
         className="scale-105 object-cover object-[55%_32%]"
       />

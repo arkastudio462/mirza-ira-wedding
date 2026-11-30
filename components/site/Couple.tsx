@@ -121,9 +121,10 @@ export default function Couple() {
             <div className="md:col-span-6">
               <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-md">
                 <Image
-                  src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in.jpg"
+                  src="/images/adat/hitam/6.jpg"
                   alt="Momen hangat Mirza dan Ira dalam busana adat hitam"
                   fill
+                  quality={90}
                   sizes="(max-width: 768px) 100vw, 440px"
                   className="parallax-photo-soft object-cover object-top"
                 />

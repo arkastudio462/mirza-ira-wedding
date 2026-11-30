@@ -19,9 +19,10 @@ export default function Quote() {
                 <div className="absolute -inset-2 rounded-[9999px_9999px_1.25rem_1.25rem] border border-ink-soft/30" />
                 <div className="arch-frame relative h-full w-full overflow-hidden shadow-md">
                   <Image
-                    src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-and-groom-st.jpg"
+                    src="/images/adat/hitam/4.jpg"
                     alt="Mirza dan Ira berfoto bersama dalam busana adat hitam"
                     fill
+                    quality={90}
                     sizes="(max-width: 640px) 224px, 256px"
                     className="parallax-photo-soft object-cover object-top"
                   />

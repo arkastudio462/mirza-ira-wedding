@@ -70,10 +70,11 @@ export default function Hero({ opened }: Props) {
       }`}
     >
       <Image
-        src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-the-bride-stands-close.jpg"
+        src="/images/adat/hitam/6.jpg"
         alt=""
         aria-hidden="true"
         fill
+        quality={90}
         sizes="100vw"
         fetchPriority="low"
         className="hero-parallax-bg pointer-events-none -z-10 object-cover object-top opacity-45 blur-[1px]"
@@ -113,9 +114,10 @@ export default function Hero({ opened }: Props) {
           <div className="absolute -inset-2.5 rounded-[9999px_9999px_1.25rem_1.25rem] border border-gold-champagne/55" />
           <div className="arch-frame relative aspect-[3/4] overflow-hidden bg-ink-mist shadow-luxury">
             <Image
-              src="/images/adat/hitam/img-u7532595358924411015-2-create-an-ultra-realistic-high-end-professional-in-ubah-posenya-agar-lebi.jpg"
+              src="/images/adat/hitam/1.jpg"
               alt="Muhammad Mirza Fahlefi dan Ira Rahmawati berfoto bersama dalam busana adat hitam"
               fill
+              quality={90}
               sizes="(max-width: 640px) 80vw, 384px"
               className="parallax-photo object-cover object-top"
             />
