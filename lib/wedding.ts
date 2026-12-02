@@ -28,15 +28,15 @@ export const wedding = {
   },
 
   /** Tanggal utama (ISO 8601, zona waktu WIB) */
-  dateISO: "2026-12-20T08:00:00+07:00",
+  dateISO: "2026-12-20T10:00:00+07:00",
   dateLabel: "Minggu, 20 Desember 2026",
   dateShort: "20 . 12 . 2026",
 
   akad: {
     title: "Akad Nikah",
-    time: "Pukul 08.00 – 10.00 WIB",
-    start: "2026-12-20T08:00:00+07:00",
-    end: "2026-12-20T10:00:00+07:00",
+    time: "Pukul 10.00 – 11.00 WIB",
+    start: "2026-12-20T10:00:00+07:00",
+    end: "2026-12-20T11:00:00+07:00",
     venue: "Kediaman Mempelai Pria",
     address:
       "Jl. Pembangunan No.103, Rt. 04/02, Kel. Serua, Kec. Ciputat, Tangerang Selatan, 15414",
